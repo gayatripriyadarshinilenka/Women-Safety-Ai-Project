@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuardianAI | Advanced Women Safety</title>
+    <link rel="stylesheet" href="common.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a href="/" class="logo">
+                <i data-lucide="shield-check"></i>
+                <span>GuardianAI</span>
+            </a>
+            <div class="nav-links">
+                <a href="/dashboard.html">Dashboard</a>
+                <a href="/safety.html">Safety Map</a>
+                <a href="/login.html" class="btn btn-outline">Login</a>
+                <a href="/register.html" class="btn btn-primary">Join Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge">AI-Powered Safety</div>
+                <h1>Your Intelligent Guardian in Every Journey.</h1>
+                <p>Leveraging real-time crime data and road risk analytics to ensure you're never alone. Smart protection for the modern world.</p>
+                <div class="hero-actions">
+                    <a href="/safety.html" class="btn btn-large btn-primary">
+                        <i data-lucide="map-pin"></i> Check Safety Now
+                    </a>
+                    <a href="/sos.html" class="btn btn-large btn-danger">
+                        <i data-lucide="alert-octagon"></i> Emergency SOS
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Background doodle svg can be used here -->
+                <img src="./app/static/images/background-doodles.svg" alt="Guardian Visualization" class="floating">
+            </div>
+        </div>
+    </header>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Smart Protection Features</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i data-lucide="brain-circuit"></i></div>
+                    <h3>AI Risk Prediction</h3>
+                    <p>Our machine learning models analyze road conditions, lighting, and time to predict potential risks.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i data-lucide="database"></i></div>
+                    <h3>Crime Data Insights</h3>
+                    <p>Integrated with regional crime statistics to provide real-time safety scores for your current district.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-wrapper"><i data-lucide="bell-ring"></i></div>
+                    <h3>Instant Alerts</h3>
+                    <p>One-tap WhatsApp SOS alerts to your emergency contacts with your precise live location coordinates.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 GuardianAI Women Safety Project. Secure. Private. Reliable.</p>
+                <div class="footer-links">
+                    <a href="/api/status">System Status</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
